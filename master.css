@@ -1,0 +1,277 @@
+.bbh-sans-hegarty-regular {
+  font-family: "BBH Sans Hegarty", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+  }}
+
+body{
+    background: linear-gradient(to right, rgb(255,255,255) ,rgb(100, 141, 90));
+     font-family: "BBH Sans Hegarty", sans-serif;
+}
+.main-content{
+    max-width: 1000px;
+}
+@keyframes slideInFromLeft {
+    0%{
+        transform: translateX(-100%);
+        opacity: 100%;
+    }
+    100%{
+        transform: translateX(0);
+        opacity: 1;
+        overflow: hidden;
+    }
+}
+.portfolio{
+    width: 125%;
+    height: auto;
+   
+    animation: slideInFromLeft 1s ease-out forwards;
+    opacity: 0;
+    position: relative;
+    top: -240px;
+    right: 200px;
+    overflow: hidden;
+}
+.text{
+ color: rgb(28, 67, 12);
+ position: relative;
+ left: 600px;
+ top: 180px;
+ overflow: hidden;
+ max-width: 450px;
+
+}
+span{
+    color: rgb(1, 29, 4);
+    text-shadow: 3px;
+}
+
+
+    
+
+.homee{
+    color: rgb(28, 67, 12);
+    transition: all 1s ease-in-out;
+    display: inline-block;
+
+}
+.homee:hover{
+    transform: scale(1.1) !important;
+   box-shadow: 0 12px 20px rgb(0, 0, 0);
+    color: white !important;
+}
+.aboutme{
+    text-align: center;
+    color: rgb(28, 67, 12);
+    position: relative;
+    left: 100px;
+    bottom: 290px;
+    font-size: 20px;
+    border: 2px solid rgb(21, 74, 21);
+    border-radius: 20px;
+    transition: all 0.3s ease-in-out;
+
+}
+.aboutme:hover{
+    transform: scale(1.1);
+    background-color: rgb(28, 67, 12);
+   box-shadow: 0 12px 20px rgb(255, 255, 255);
+    color: white;
+}
+
+.skilldiv{
+    text-align: center;
+    color: rgb(28, 67, 12);
+    position: relative;
+    left: 100px;
+    bottom: 250px;
+    font-size: 20px;
+    border: 2px solid rgb(21, 74, 21);
+    border-radius: 20px;
+    transition: all 0.3s ease-in-out;
+
+}
+.skilldiv:hover{
+    transform: scale(1.1);
+    background-color: rgb(28, 67, 12);
+   box-shadow: 0 12px 20px rgb(255, 255, 255);
+    color: white;
+}
+.material-icons {
+  font-family: 'Material Icons';
+  font-weight: normal;
+  font-style: normal;
+  display: inline-block;
+  line-height: 1;
+  text-transform: none;
+  letter-spacing: normal;
+  word-wrap: normal;
+  white-space: nowrap;
+  direction: ltr;
+  /* Support for all WebKit browsers. */
+  -webkit-font-smoothing: antialiased;
+  /* Support for Safari and Chrome. */
+  text-rendering: optimizeLegibility;
+  /* Support for Firefox. */
+  -moz-osx-font-smoothing: grayscale;
+  /* Support for IE. */
+  font-feature-settings: 'liga';
+}
+.tech{
+    background-color: rgb(235, 250, 236);
+    color: rgb(28, 67, 12);
+    width: 25%;
+    height: 300px;
+border-radius: 20px;
+position: relative;
+left: 100px;
+
+}
+.social{
+    background-color: rgb(238, 252, 238);
+    color: rgb(28, 67, 12);
+    height: 300px;
+    width: 250px;
+border-radius: 20px;
+display: inline-block;
+position: relative;
+top: 20px;
+left: 120px;
+
+}
+.language{
+    background-color: rgb(238, 252, 238);
+    color: rgb(28, 67, 12);
+    height: 300px;
+    width: 250px;
+border-radius: 20px;
+display: inline-block;
+position: relative;
+bottom: 50px;
+left: 180px;
+
+}
+.research{
+    background-color: rgb(238, 252, 238);
+    color: rgb(28, 67, 12);
+    height: 300px;
+    width: 250px;
+border-radius: 20px;
+display: inline-block;
+position: relative;
+bottom: 20px;
+right: 300px;
+
+}
+
+
+
+.main-header {
+    width: 100%;
+    background-color: #50b7764b; 
+    position: sticky; 
+    top: 50; 
+    z-index: 1000; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); 
+    padding: 15px 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center; 
+   
+}
+
+
+.nav-link {
+    text-decoration: none; 
+    color:rgb(26, 51, 26);
+    font-size: 18px;
+    font-weight: 600; 
+    padding: 5px 10px;
+    transition: color 0.3s; 
+}
+
+.nav-link:hover {
+    color: #38761d; 
+}
+
+.contact-link {
+    border: 2px solid var(--dark-green); 
+    padding: 5px 15px; 
+    border-radius: 5px; 
+}
+.networking{
+    color: #2b5818;
+    position: relative;
+    width: 100px;
+}
+
+.research{
+    color: #2b5818;
+    position: relative;
+    bottom: 400px;
+    left: 50px;
+}
+footer{
+    background-color: #2b5818;
+   justify-content: center;
+    height: 250px;
+    width: 100%;
+    position: relative;
+    left: 100px;
+    
+}
+.net1{
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    position: relative;
+    left: 20%;
+    font-size: 25px;
+
+}
+.net2{
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    position: relative;
+    left: 27%;
+    font-size: 25px;
+
+}
+.net3{
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    position: relative;
+    left: 32%;
+    font-size: 25px;
+
+}
+.net4{
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    position: relative;
+    left: 45%;
+    font-size: 25px;
+
+}
+.footer-container{
+    color: white;
+    font-size: 120px;
+    justify-content: center;
+}
+h3{
+    color: white;
+    text-align: center;
+    font-size: 60px;
+}
